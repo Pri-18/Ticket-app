@@ -1,0 +1,7 @@
+access tickets api:
+  title: 'access the restricted api'
+  description: 'Custom restricted api'
+
+manage tickets via api:
+  title: 'manage the restricted api'
+  description: 'Custom restricted api'

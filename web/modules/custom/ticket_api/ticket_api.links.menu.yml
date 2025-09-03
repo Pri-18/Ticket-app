@@ -1,0 +1,13 @@
+custom_form.settings:
+  title: 'Set api key'
+  description: 'Set api key.'
+  route_name: ticket_api.settingsForm
+  parent: system.admin_config_system
+  weight: 100
+
+ticket_api.export_menu:
+  title: 'Export Tickets (CSV)'
+  description: 'Export Ticket nodes to CSV with filters.'
+  route_name: ticket_api.export_form
+  parent: system.admin_content
+  weight: 50

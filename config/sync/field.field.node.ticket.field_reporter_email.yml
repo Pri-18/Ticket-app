@@ -1,0 +1,19 @@
+uuid: 49104f33-d449-4992-8754-ef372bf1c6fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_reporter_email
+    - node.type.ticket
+id: node.ticket.field_reporter_email
+field_name: field_reporter_email
+entity_type: node
+bundle: ticket
+label: 'Reporter email'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

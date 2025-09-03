@@ -1,0 +1,24 @@
+uuid: 062b19c5-1a7b-45aa-bbe1-d62885a72b75
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.ticket
+  module:
+    - text
+id: node.ticket.body
+field_name: body
+entity_type: node
+bundle: ticket
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

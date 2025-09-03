@@ -1,0 +1,38 @@
+uuid: c8e03f9c-7d39-4821-aaa7-a202de9f0aea
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.ticket.body
+    - field.field.node.ticket.field_assigned_to
+    - field.field.node.ticket.field_priority
+    - field.field.node.ticket.field_reporter_email
+    - field.field.node.ticket.field_status
+    - node.type.ticket
+  module:
+    - text
+    - user
+id: node.ticket.teaser
+targetEntityType: node
+bundle: ticket
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_assigned_to: true
+  field_priority: true
+  field_reporter_email: true
+  field_status: true

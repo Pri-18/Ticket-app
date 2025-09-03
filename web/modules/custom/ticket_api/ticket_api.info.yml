@@ -1,0 +1,5 @@
+name: 'ticket_api'
+type: module
+description: 'To handle the api of tickets.'
+package: Custom
+core_version_requirement: ^10 || ^11

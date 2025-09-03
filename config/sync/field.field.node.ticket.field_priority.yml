@@ -1,0 +1,21 @@
+uuid: e2e244c4-cced-4e82-9085-badf8b01d31d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_priority
+    - node.type.ticket
+  module:
+    - options
+id: node.ticket.field_priority
+field_name: field_priority
+entity_type: node
+bundle: ticket
+label: priority
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

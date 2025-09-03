@@ -1,0 +1,6 @@
+services:
+  ticket_api.api_key_access:
+    class: Drupal\ticket_api\Access\ApiKeyAccessCheck
+    arguments: ['@config.factory','@request_stack']
+    tags:
+      - { name: access_check }

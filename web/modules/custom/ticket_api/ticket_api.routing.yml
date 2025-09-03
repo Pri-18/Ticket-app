@@ -1,0 +1,55 @@
+ticket_api.list:
+  path: '/ticket-api/v1'
+  defaults:
+    _controller: '\Drupal\ticket_api\Controller\TicketApiController::listTickets'
+  methods: [GET]
+  requirements:
+    _custom_access: 'ticket_api.api_key_access::access'
+
+ticket_api.getTicket:
+  path: '/ticket-api/v1/{id}'
+  defaults:
+    _controller: '\Drupal\ticket_api\Controller\TicketApiController::getTicket'
+  requirements:
+    _permission: 'access content'
+  methods: [GET]
+  options:
+    parameters:
+      id:
+        type: 'int'
+
+ticket_api.createTicket:
+  path: '/ticket-api/v1/create'
+  defaults:
+    _controller: '\Drupal\ticket_api\Controller\TicketApiController::createTicket'
+  methods: [POST]
+  requirements:
+    _permission: 'access content'
+
+ticket_api.updatStatus:
+  path: '/ticket-api/v1/update/{id}'
+  defaults:
+    _controller: '\Drupal\ticket_api\Controller\TicketApiController::updateTicketStatus'
+  methods: [PATCH]
+  requirements:
+    _permission: 'access content'
+  options:
+    parameters:
+      id: 
+        type: 'int'
+
+ticket_api.settingsForm:
+  path: '/admin/config/system/ticket-api-settings'
+  defaults:
+    _form: '\Drupal\ticket_api\Form\SettingsForm'
+    _title: 'Custom Config Form'
+  requirements:
+    _permission: 'administer site configuration'
+
+ticket_api.export_form:
+  path: '/admin/content/tickets/export'
+  defaults:
+    _form: '\Drupal\ticket_api\Form\TicketExportForm'
+    _title: 'Export Tickets (CSV)'
+  requirements:
+    _permission: 'access content'
